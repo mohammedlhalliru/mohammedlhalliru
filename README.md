@@ -11,8 +11,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-labaran-halliru/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hallibross@live.com)
-[![Tableau](https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/mohammed.halliru/vizzes)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Projects-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mohammedhalliru)
 
 </div>
 
@@ -24,7 +22,7 @@ I am a business intelligence and analytics professional with 8+ years of experie
 
 I combine business expertise with technical capabilities in **Power BI, SQL, Python, and data modeling** to develop analytical solutions, automate reporting, identify performance drivers, and support data-driven decision-making.
 
-I hold a Master's degree in Business Analytics from Hult International Business School and am currently pursuing an Executive MBA at New England College.
+I hold a Master's degree in Business Analytics from Hult International Business School and am currently pursuing an Executive Master of Business Administration (EMBA) at New England College.
 
 My areas of interest include business intelligence, financial analytics, workforce analytics, customer experience, and operational performance.
 
@@ -84,7 +82,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics">
-<img src="./assets/workforce-analytics.png" width="400" alt="Workforce Scheduling and Availability Analytics">
+<img src="./assets/Workforce%20Scheduling%20Analytics%20Dashboard-1.png" width="400" alt="Workforce Scheduling and Availability Analytics">
 </a>
 </td>
 
@@ -108,7 +106,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance">
-<img src="./assets/hr-analytics.png" width="400" alt="Employee Attrition and Retention Analytics">
+<img src="./assets/HR%20Analytics%20Team%20Dashboard-2.png" width="400" alt="Employee Attrition and Retention Analytics">
 </a>
 </td>
 
@@ -132,7 +130,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant">
-<img src="./assets/restaurant-analytics.png" width="400" alt="Restaurant Operations Analytics">
+<img src="./assets/Restaurant%20Operations%20Analytics-3.png" width="400" alt="Restaurant Operations Analytics">
 </a>
 </td>
 
@@ -156,7 +154,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-">
-<img src="./assets/ibm-capstone.png" width="400" alt="IBM Data Analyst Capstone">
+<img src="./assets/Futuristic%20IBM%20Data%20Analytics%20Workspace-4.png" width="400" alt="IBM Data Analyst Capstone">
 </a>
 </td>
 
@@ -180,7 +178,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis">
-<img src="./assets/nyc-analytics.png" width="400" alt="New York City Rat Sighting Analysis">
+<img src="./assets/New%20York%20City%20Rat%20Sightings%20Analysis-5.png" width="400" alt="New York City Rat Sighting Analysis">
 </a>
 </td>
 
@@ -204,7 +202,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 <tr>
 <td width="40%" valign="top">
 <a href="https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis">
-<img src="./assets/gapminder-analytics.png" width="400" alt="Gapminder Global Analytics">
+<img src="./assets/Gapminder%20Global%20Analytics%20Dashboard-6.png" width="400" alt="Gapminder Global Analytics">
 </a>
 </td>
 
@@ -227,7 +225,7 @@ Results achieved through performance monitoring, quality assurance, operational 
 
 </table>
 
-<sub>Project covers are AI-generated illustrative artwork. Charts and metrics depicted in the covers are not necessarily actual project findings. Refer to the individual repositories for verified analytical results, datasets, code, and dashboard outputs.</sub>
+<sub>Project covers are AI-generated illustrative artwork. Charts and metrics depicted in the covers are not necessarily actual project findings. Refer to the individual repositories for analytical results, datasets, code, and dashboard outputs.</sub>
 
 ---
 
@@ -237,25 +235,15 @@ Results achieved through performance monitoring, quality assurance, operational 
 
 ---
 
-## Dashboard Portfolio
-
-Explore my interactive data visualizations and business intelligence dashboards.
-
-[![Tableau Public](https://img.shields.io/badge/Tableau_Public-Explore_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/mohammed.halliru/vizzes)
-
-[![Power BI Portfolio](https://img.shields.io/badge/Power_BI-Explore_Projects-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics)
-
-[![Kaggle](https://img.shields.io/badge/Kaggle-Explore_Analytics-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mohammedhalliru)
-
----
-
 ## Education
 
-| Qualification | Institution |
-|:---|:---|
-| Executive MBA — In Progress | New England College |
-| MS Business Analytics — 2025 | Hult International Business School |
-| Bachelor's Degree in Business & Administration | University of Sunderland |
+| Degree | Institution | Status |
+|:---|:---|:---|
+| Executive Master of Business Administration (EMBA) | New England College | In Progress |
+| Master of Science in Business Analytics (MSBA) | Hult International Business School | 2025 |
+| Bachelor's Degree in Business & Administration | University of Sunderland | Completed |
+
+---
 
 ## Certifications & Recognition
 

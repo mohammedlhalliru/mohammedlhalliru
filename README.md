@@ -1,20 +1,16 @@
-[README (8).md](https://github.com/user-attachments/files/34269386/README.8.md)
-## Hi there 👋
 
 <div align="center">
 
 # Mohammed Labaran Halliru
 
-### Business Intelligence Analyst · Data Analyst · Power BI Developer
+### Business Intelligence Analyst | Data Analyst | Business Analyst | Power BI Developer
 
-**Turning complex data into clear insights, actionable dashboards, and better business decisions.**
+**Transforming complex data into actionable insights and measurable business value.**
 
-![Profile Views](https://komarev.com/ghpvc/?username=mohammedlhalliru&label=Profile%20Views&color=1f4e79&style=flat-square)
-![Location](https://img.shields.io/badge/Based%20in-Boston%2C%20MA-17365D?style=flat-square)
-![Open to Work](https://img.shields.io/badge/Open%20to-U.S.%20Analytics%20Opportunities-2E7D67?style=flat-square)
+📍 Boston, Massachusetts | Open to opportunities across the United States
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-labaran-halliru/)
-[![Email](https://img.shields.io/badge/Email-Contact-17365D?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hallibross@live.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-labaran-halliru/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hallibross@live.com)
 [![Tableau](https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/mohammed.halliru/vizzes)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Projects-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mohammedhalliru)
 
@@ -24,114 +20,259 @@
 
 ## About Me
 
-I am a **business intelligence and operations analytics professional** with 8+ years of experience across airline operations, quality assurance, business reporting, and analytics. I combine operational knowledge with **Power BI, SQL, Python, R, and Excel** to build reliable reporting, investigate performance drivers, and communicate insights to stakeholders.
+I am a business intelligence and analytics professional with 8+ years of experience across business operations, performance analytics, quality assurance, and process improvement.
 
-I hold a **Master of Science in Business Analytics from Hult International Business School** and am continuing my professional development through an Executive MBA. My interests include workforce analytics, customer experience, operational efficiency, and business performance measurement.
+I combine business expertise with technical capabilities in **Power BI, SQL, Python, and data modeling** to develop analytical solutions, automate reporting, identify performance drivers, and support data-driven decision-making.
 
-### Business Impact
+I hold a Master's degree in Business Analytics from Hult International Business School and am currently pursuing an Executive MBA at New England College.
 
-- **Reduced an airline operations backlog from four days to approximately 24 hours** through process and performance improvements.
-- **Improved team productivity by approximately 30%**, first-contact resolution by 25%, and customer satisfaction by 20% in prior airline operations roles.
-- **Reduced customer complaints by approximately 40%** through quality monitoring and operational improvements.
-- Led and supported **teams of 30+ agents** in round-the-clock service operations.
-
-*These figures summarize previously reported professional results; see my résumé or LinkedIn for employment context.*
+My areas of interest include business intelligence, financial analytics, workforce analytics, customer experience, and operational performance.
 
 ---
 
-## Technical Toolkit
+## Professional Impact
+
+| Business Outcome | Achievement |
+|:---|:---:|
+| Operational productivity | **30% improvement** |
+| Customer complaints | **40% reduction** |
+| First-contact resolution | **25% improvement** |
+| Customer satisfaction | **20% improvement** |
+| Operational backlog | **4 days to 24 hours** |
+| Team leadership | **30+ employees** |
+
+Results achieved through performance monitoring, quality assurance, operational analysis, and process improvement in airline operations.
+
+---
+
+## Technical Expertise
 
 <div align="center">
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-17365D?style=for-the-badge)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS_Athena-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-| Focus | Skills and tools |
-| :--- | :--- |
-| **Business intelligence** | Power BI, DAX, Power Query, Tableau, IBM Cognos, executive dashboards |
-| **Analytics and programming** | SQL, Python (pandas, NumPy, scikit-learn), R, advanced Excel |
-| **Data platforms** | PostgreSQL, SQL Server, Snowflake, AWS Athena, Oracle fundamentals |
-| **Analytics methods** | Data cleaning, exploratory analysis, KPI design, statistical analysis, forecasting, machine learning |
-| **Business collaboration** | Requirements gathering, stakeholder communication, QA, root-cause analysis, process improvement |
+| Domain | Tools & Competencies |
+|:---|:---|
+| Business Intelligence | Power BI, DAX, Power Query, Tableau, IBM Cognos |
+| Programming | SQL, Python, R |
+| Data Analysis | Pandas, NumPy, Scikit-learn, Advanced Excel |
+| Databases & Cloud | PostgreSQL, SQL Server, Snowflake, AWS Athena |
+| Data Engineering | ETL, Data Cleaning, Data Modeling, Star Schema |
+| Statistical Analytics | EDA, Regression, Forecasting, Machine Learning |
+| Business Analysis | Requirements Gathering, KPI Development, Root Cause Analysis, Stakeholder Management |
+| Development Tools | Git, GitHub, Jupyter Notebook, VS Code |
 
 ---
 
-## Featured Projects
+## Featured Analytics Projects
 
-### 01 · Workforce Scheduling & Availability Analytics
+<table>
 
-[![Workforce Scheduling repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=Workforce-Scheduling-Analytics&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics)
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics">
+<img src="./assets/workforce-analytics.png" width="400" alt="Workforce Scheduling and Availability Analytics">
+</a>
+</td>
 
-**Power BI · Power Query · DAX · Workforce Analytics**  
-A workforce scheduling portfolio project examining shift coverage, workload distribution, and employee availability alignment. The project materials describe 590 shifts, 2,688 scheduled hours, and a 74.66% availability match rate in a synthetic dataset.
+<td width="60%" valign="top">
 
-[Explore repository](https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics)
+<h3><a href="https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics">Workforce Scheduling & Availability Analytics</a></h3>
 
-### 02 · IBM HR Analytics: Employee Attrition & Performance
+<p>An end-to-end business intelligence solution designed to evaluate workforce utilization, employee availability, staffing coverage, and scheduling efficiency.</p>
 
-[![IBM HR Analytics repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=IBM-HR-Analytics-Employee-Attrition-Performance&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance)
+<p>Using synthetic data covering 590 shifts, 22 employees, and 2,688 scheduled hours, the project identifies scheduling gaps and opportunities for operational improvement.</p>
 
-**HR Analytics · Power BI · Employee Retention**  
-Exploration of employee attrition, departmental differences, compensation, and retention-related patterns using the public IBM HR Analytics sample dataset. Project attribution and original versus independently developed components should remain clear in the repository.
+<p><strong>Key Finding:</strong> 74.66% availability match rate among comparable shifts.</p>
 
-[Explore repository](https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance)
+<p><strong>Tools:</strong> Power BI, DAX, Power Query, Star Schema, ETL</p>
 
-### 03 · HR Analytics
+<a href="https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics">Explore Project →</a>
 
-[![HR Analytics repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=HR-Analytics-&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/HR-Analytics-)
+</td>
+</tr>
 
-**People Analytics · Retention Insights**  
-A companion repository focused on HR data exploration and employee turnover insights.
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance">
+<img src="./assets/hr-analytics.png" width="400" alt="Employee Attrition and Retention Analytics">
+</a>
+</td>
 
-[Explore repository](https://github.com/mohammedlhalliru/HR-Analytics-)
+<td width="60%" valign="top">
 
-### 04 · Optimizing Orders in Restaurant
+<h3><a href="https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance">Employee Attrition & Retention Analytics</a></h3>
 
-[![Restaurant Analytics repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=Optimizing-Orders-in-Restaurant&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant)
+<p>A reproducible analytical study examining employee turnover, compensation, overtime, job satisfaction, and workforce retention patterns using the public IBM HR Analytics dataset.</p>
 
-**Operations Analytics · Customer Demand · Data Visualization**  
-Analysis of restaurant ordering patterns to explore demand, service operations, and opportunities for better resource allocation.
+<p>The analysis evaluates 1,470 employee records, including 237 employee departures, to identify factors associated with attrition.</p>
 
-[Explore repository](https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant)
+<p><strong>Key Findings:</strong> 16.12% attrition rate and 83.88% retention rate.</p>
 
-### 05 · IBM Data Analyst Capstone
+<p><strong>Tools:</strong> Python, Pandas, Exploratory Data Analysis, Employee Segmentation</p>
 
-[![IBM Capstone repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=IBM-Data-Analyst-Capstone-Project-&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-)
+<a href="https://github.com/mohammedlhalliru/IBM-HR-Analytics-Employee-Attrition-Performance">Explore Project →</a>
 
-**Python · Data Preparation · Exploratory Analysis · Visualization**  
-An end-to-end capstone covering data collection, cleaning, analysis, and communicating insights.
+</td>
+</tr>
 
-[Explore repository](https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-)
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant">
+<img src="./assets/restaurant-analytics.png" width="400" alt="Restaurant Operations Analytics">
+</a>
+</td>
 
-### 06 · New York City Rat Sighting Analysis
+<td width="60%" valign="top">
 
-[![NYC Rat Sightings repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=New-York-City-Rat-Sighting-Analysis&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis)
+<h3><a href="https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant">Restaurant Operations & Demand Analytics</a></h3>
 
-**Public Data · Exploratory Analysis · Urban Analytics**  
-Investigating reported rat sightings in New York City to explore patterns in public-service data.
+<p>A business analytics project investigating restaurant ordering patterns, customer demand, location performance, and sales channels.</p>
 
-[Explore repository](https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis)
+<p>The analysis explores opportunities to optimize restaurant operations, improve resource allocation, understand customer purchasing behavior, and develop targeted promotional strategies.</p>
 
-### 07 · Gapminder Data Visualization & Uncertainty Analysis
+<p><strong>Business Focus:</strong> Demand analysis, location performance, and operational efficiency.</p>
 
-[![Gapminder repository](https://github-readme-stats.vercel.app/api/pin/?username=mohammedlhalliru&repo=Gapminder-Data-Visualization-and-Uncertainty-Analysis&theme=default&hide_border=false)](https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis)
+<p><strong>Tools:</strong> Python, Pandas, Jupyter Notebook, Data Visualization</p>
 
-**Statistical Visualization · Global Development · Uncertainty**  
-Exploring development indicators and communicating data patterns with attention to uncertainty.
+<a href="https://github.com/mohammedlhalliru/Optimizing-Orders-in-Restaurant">Explore Project →</a>
 
-[Explore repository](https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis)
+</td>
+</tr>
 
-> **Project preview note:** The cards above pull repository information dynamically from GitHub. For richer visual previews, add a real screenshot to each project repository and embed it here using `![Project screenshot](https://raw.githubusercontent.com/mohammedlhalliru/REPOSITORY/main/screenshots/IMAGE.png)` after confirming the exact path.
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-">
+<img src="./assets/ibm-capstone.png" width="400" alt="IBM Data Analyst Capstone">
+</a>
+</td>
+
+<td width="60%" valign="top">
+
+<h3><a href="https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-">IBM Data Analyst Capstone: Technology & Industry Trends</a></h3>
+
+<p>An end-to-end data analytics project exploring technology adoption, programming language preferences, and developer industry trends.</p>
+
+<p>Completed as part of the IBM Data Analyst Professional Certificate, the project demonstrates the complete analytics lifecycle, from data acquisition and transformation to dashboard development and business recommendations.</p>
+
+<p><strong>Skills:</strong> API extraction, web scraping, data wrangling, and dashboard reporting.</p>
+
+<p><strong>Tools:</strong> Python, SQL, REST APIs, IBM Cognos</p>
+
+<a href="https://github.com/mohammedlhalliru/IBM-Data-Analyst-Capstone-Project-">Explore Project →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis">
+<img src="./assets/nyc-analytics.png" width="400" alt="New York City Rat Sighting Analysis">
+</a>
+</td>
+
+<td width="60%" valign="top">
+
+<h3><a href="https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis">New York City Rat Sighting Analysis</a></h3>
+
+<p>A public-sector analytics project investigating the geographical distribution, seasonal patterns, and temporal trends of reported rat sightings across New York City.</p>
+
+<p>The project demonstrates how public data and statistical visualization can be used to understand urban environmental challenges and support evidence-based decision-making.</p>
+
+<p><strong>Skills:</strong> Spatial visualization, temporal analysis, and public-sector analytics.</p>
+
+<p><strong>Tools:</strong> R, Tidyverse, ggplot2, Statistical Visualization</p>
+
+<a href="https://github.com/mohammedlhalliru/New-York-City-Rat-Sighting-Analysis">Explore Project →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="40%" valign="top">
+<a href="https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis">
+<img src="./assets/gapminder-analytics.png" width="400" alt="Gapminder Global Analytics">
+</a>
+</td>
+
+<td width="60%" valign="top">
+
+<h3><a href="https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis">Gapminder: Global Economic & Health Analytics</a></h3>
+
+<p>A statistical analysis of global economic development, population growth, life expectancy, and income disparities using the Gapminder dataset.</p>
+
+<p>The project examines development indicators across continents between 1952 and 2007, emphasizing statistical visualization, cross-country comparisons, and communication of uncertainty.</p>
+
+<p><strong>Skills:</strong> Statistical analysis, data storytelling, and comparative visualization.</p>
+
+<p><strong>Tools:</strong> R, ggplot2, Statistical Analysis, Data Visualization</p>
+
+<a href="https://github.com/mohammedlhalliru/Gapminder-Data-Visualization-and-Uncertainty-Analysis">Explore Project →</a>
+
+</td>
+</tr>
+
+</table>
+
+<sub>Project covers are AI-generated illustrative artwork. Charts and metrics depicted in the covers are not necessarily actual project findings. Refer to the individual repositories for verified analytical results, datasets, code, and dashboard outputs.</sub>
+
+---
+
+## Additional Projects & Learning Resources
+
+- [HR Analytics Power BI Dashboard](https://github.com/mohammedlhalliru/HR-Analytics-) — Adapted third-party learning project with original creator attribution.
+
+---
+
+## Dashboard Portfolio
+
+Explore my interactive data visualizations and business intelligence dashboards.
+
+[![Tableau Public](https://img.shields.io/badge/Tableau_Public-Explore_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/mohammed.halliru/vizzes)
+
+[![Power BI Portfolio](https://img.shields.io/badge/Power_BI-Explore_Projects-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/mohammedlhalliru/Workforce-Scheduling-Analytics)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-Explore_Analytics-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mohammedhalliru)
+
+---
+
+## Education
+
+| Qualification | Institution |
+|:---|:---|
+| Executive MBA — In Progress | New England College |
+| MS Business Analytics — 2025 | Hult International Business School |
+| Bachelor's Degree in Business & Administration | University of Sunderland |
+
+## Certifications & Recognition
+
+- IBM Data Analyst Professional Certificate
+- Global Citizen Award — Hult International Business School, 2025
+- International Institute of Business Analysis (IIBA) Member
+
+---
+
+## Current Professional Development
+
+- Advanced Power BI and DAX
+- Advanced SQL and query optimization
+- Python for analytics and automation
+- Enterprise data modeling
+- End-to-end business intelligence solutions
+- Financial and operational analytics
 
 ---
 
@@ -139,54 +280,36 @@ Exploring development indicators and communicating data patterns with attention 
 
 <div align="center">
 
-![Mohammed's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammedlhalliru&show_icons=true&theme=default&hide_border=false&rank_icon=github)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mohammedlhalliru&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Statistics">
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedlhalliru&layout=compact&theme=default&hide_border=false)
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedlhalliru&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages">
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=mohammedlhalliru&theme=transparent&hide_border=true" alt="GitHub Contribution Streak">
 
 </div>
-
-*GitHub activity widgets are provided by a third-party service and may occasionally fail to load. Language statistics describe public repository contents, not overall professional proficiency.*
-
----
-
-## Education & Professional Development
-
-- **MS, Business Analytics** — Hult International Business School (2025)
-- **Executive MBA** — New England College (in progress)
-- **Bachelor's degree, Business & Administration** — University of Sunderland
-- **IBM Data Analyst Professional Certificate**
-- **IIBA member**
 
 ---
 
 ## Let's Connect
 
-I am interested in **Business Intelligence Analyst, Data Analyst, Business Analyst, Power BI Developer, and Business Operations Analytics** opportunities across the United States.
+I am open to opportunities across the United States in:
 
-- **LinkedIn:** [mohammed-labaran-halliru](https://www.linkedin.com/in/mohammed-labaran-halliru/)
-- **Tableau Public:** [My dashboards](https://public.tableau.com/app/profile/mohammed.halliru/vizzes)
-- **Kaggle:** [mohammedhalliru](https://www.kaggle.com/mohammedhalliru)
-- **GitHub:** [mohammedlhalliru](https://github.com/mohammedlhalliru)
-- **Email:** [hallibross@live.com](mailto:hallibross@live.com)
+- Business Intelligence Analytics
+- Data Analytics
+- Business Analysis
+- Power BI Development
+- Operations & Performance Analytics
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-labaran-halliru/)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hallibross@live.com)
+
 ---
 
-<sub>Portfolio analyses use public or synthetic data where indicated. Dataset sources and third-party contributions should be credited within their respective repositories.</sub>
+**Turning Data into Insights. Turning Insights into Impact.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=mohammedlhalliru&label=Portfolio%20Visitors&color=17365D&style=flat-square)
 
 </div>
-<!--
-**mohammedlhalliru/mohammedlhalliru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
